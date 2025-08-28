@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cascata, especificidade e combinadores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cascata, especificidade e combinadores</h1>
+        <nav>
+            <ul>
+                <li><a href="#cascata">Regra da cascata</a></li>
+                <li><a href="#especificidade">Especificidade</a></li>
+                <li><a href="#combinadores">Combinação de seletores</a></li>
+                <li><a href="#pseudo">Pseudo-classes</a></li>
+                <li><a href="#display">Display inline e block</a></li>
+                <li><a href="#elementos">Elementos inline e block</a></li>
+                <li><a href="#espacamento">Margin, padding e border</a></li>
+                <li><a href="#boxsizing">Box-sizing</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="cascata">
+            <h2>Regra da cascata no CSS</h2>
+    <p>O CSS aplica estilos em ordem de prioridade. Primeiro considera a origem (navegador, estilos externos, inline no HTML), depois a especificidade (id é mais forte que classe, que é mais forte que tag) e, se houver empate, vale o último estilo escrito no código.</p>
+     </section>
+
+    <section id="especificidade">
+        <h2>Especificidade</h2>
+    <p>Especificidade é a forma como o navegador decide qual regra aplicar quando há conflito. Seletores por tag (ex: p) têm pouco peso, seletores por classe (ex: .titulo) têm mais peso e seletores por id (ex: #principal) são os mais fortes.</p>
+    </section>
+    
+   <section id="combinadores">
+     <h2>Combinação de seletores</h2>
+    <p>A combinação com espaço (.primeiro h1) seleciona todos os h1 dentro de .primeiro, mesmo que não sejam filhos diretos. A combinação com > (.primeira > h1) pega apenas os h1 filhos diretos. Já a combinação com + (.primeira h1 + h1) seleciona apenas o h1 que vem logo após outro h1 dentro de .primeira.</p>
+   </section>
+
+   <section id="pseudo">
+     <h2>Pseudo-classes</h2>
+    <p>:first-child seleciona o primeiro filho de um pai, :last-child pega o último, :nth-child(n) seleciona o filho na posição indicada e :nth-of-type(n) funciona igual, mas restrito a um tipo de elemento específico, como só li ou só p.</p>
+   </section>
+
+    <section id="display">
+        <h2>Display inline e block</h2>
+    <p>Elementos inline ocupam apenas o espaço do conteúdo, ficam lado a lado e não aceitam width e height. Já os elementos block ocupam toda a largura disponível, quebram linha automaticamente e aceitam propriedades de dimensão e espaçamento (largura, altura, margin e padding).</p>
+    </section>
+
+    <section id="elementos">
+        <h2>Elementos inline e elementos block</h2>
+        <h3>Inline</h3>
+        <ul>
+            <li>a</li>
+            <li>span</li>
+            <li>strong</li>
+            <li>em</li>
+            <li>img</li>
+            <li>label</li>
+        </ul>
+        <h3>Block</h3>
+        <ul>
+            <li>div</li>
+            <li>p</li>
+            <li>h1-h6</li>
+            <li>ul</li>
+            <li>ol</li>
+            <li>li</li>
+            <li>section</li>
+            <li>header</li>
+            <li>footer</li>
+        </ul>
+    </section>
+
+<section id="espacamento">
+    <h2>Serventia de margin, padding e border + shorthand</h2>
+<p>Margin define o espaço externo entre o elemento e outros ao redor. Padding define o espaço interno entre o conteúdo e a borda. Border é a linha que contorna o elemento. As três aceitam shorthand: 1 valor (todos os lados), 2 valores (cima/baixo e esquerda/direita), 3 valores (cima, lados e baixo) e 4 valores (cima, direita, baixo e esquerda). Também é possível usar sufixos: -block (vertical), -inline (horizontal) e lados específicos (-top, -bottom, -left, -right).</p>
+</section>
+
+<section id="boxsizing">
+    <h2>Box-sizing: border-box</h2>
+<p>Com o valor content-box (padrão), o width considera só o conteúdo e o padding/border aumentam o tamanho total. Já com border-box, o width já inclui conteúdo, padding e border, o que facilita manter layouts organizados sem ultrapassar a largura definida.</p>
+</section>
+
+
+    </main>
+
+
+</body>
+</html>

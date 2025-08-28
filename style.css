@@ -1,0 +1,107 @@
+h1 {
+    color: oklch(27.1% 0.105 12.094);
+    font-size: 40px;
+}
+
+#cascata h2{
+    color: oklch(41% 0.159 10.272);
+}
+
+#especificidade h2{
+    color: oklch(45.5% 0.188 13.697);
+}
+
+#combinadores h2{
+    color: oklch(51.4% 0.222 16.935);
+}
+
+#pseudo h2{
+    color: oklch(58.6% 0.253 17.585);
+}
+
+#display h2{
+    color: oklch(41% 0.159 10.272);
+}
+
+#elementos h2{
+    color: oklch(45.5% 0.188 13.697);
+}
+
+#espacamento h2{
+    color: oklch(51.4% 0.222 16.935);
+}
+
+#boxsizing h2{
+    color: oklch(58.6% 0.253 17.585);
+}
+
+body {
+    background-color:oklch(89.2% 0.058 10.001);
+    width: 800px;
+    padding: 20px;
+    margin-inline: auto;
+   
+}
+
+header {
+     background-color: oklch(94.8% 0.028 342.258);
+     width: 800px;
+    padding: 20px;
+     margin-inline: auto;
+  
+}
+
+main {
+     background-color: oklch(94.8% 0.028 342.258);
+    width: 800px;
+    padding: 20px;
+    margin-inline: auto;
+}
+
+li {
+    color: oklch(28.4% 0.109 3.907);
+}
+
+#cascata {
+    color:oklch(27.1% 0.105 12.094);
+    font-size: 18px;
+}
+
+#especificidade {
+    color: oklch(27.1% 0.105 12.094) ;
+    font-size: 18px;
+}
+
+#combinadores {
+    color: oklch(27.1% 0.105 12.094);
+    font-size: 18px;
+}
+
+#pseudo {
+    color: oklch(27.1% 0.105 12.094);
+    font-size: 18px;
+}
+
+#display {
+    color: oklch(27.1% 0.105 12.094);
+    font-size: 18px;
+}
+
+#elementos {
+    color: oklch(27.1% 0.105 12.094);
+    font-size: 18px;
+}
+
+#espacamento {
+    color: oklch(27.1% 0.105 12.094);
+    font-size: 18px;
+}
+
+#boxsizing {
+    color: oklch(27.1% 0.105 12.094);
+    font-size: 18px;
+}
+
+h2 {
+    font-size: 27px;
+}
